@@ -3,7 +3,7 @@
 title: "<Title>"
 description: "<One sentence shown on the card and under the title.>"
 date: YYYY-MM-DD
-tags: ["<tag>"]            # optional, e.g. ["code", "life"]
+tags: ["<tag>"]            # optional, e.g. ["food", "walks", "holiday"]
 emoji: "✦"                 # optional, shown on the card when there's no cover photo
 # cover: "./cover.jpg"     # optional
 # coverAlt: "<What the cover shows>"
