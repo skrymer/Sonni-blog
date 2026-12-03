@@ -1,0 +1,19 @@
+---
+import { Image } from 'astro:assets';
+import type { CollectionEntry } from 'astro:content';
+import { colourFor, fmt } from '../lib';
+interface Props { post: CollectionEntry<'posts'>; index: number }
+const { post, index } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const { title, description, date, tags, emoji, cover, coverAlt } = post.data;
+---
+<a class="card" href={`${base}posts/${post.id}/`} style={`--bg: ${colourFor(index)}`}>
+  {cover ? <Image src={cover} alt={coverAlt ?? ''} widths={[400, 700]} sizes="(min-width: 40rem) 22rem, 100vw" />
+         : <div class="emoji" aria-hidden="true">{emoji ?? '✦'}</div>}
+  <div class="card-body">
+    <span class="meta">{fmt(date)}</span>
+    <h2>{title}</h2>
+    <p>{description}</p>
+    {tags.length > 0 && <div class="tags">{tags.map((t) => <span class="tag">#{t}</span>)}</div>}
+  </div>
+</a>

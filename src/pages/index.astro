@@ -1,0 +1,26 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import PostCard from '../components/PostCard.astro';
+
+const posts = (await getCollection('posts', ({ data }) => !data.draft))
+  .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
+---
+<Base>
+  <section class="hero wrap">
+    <span class="sticker">random posts</span>
+    <h1>Hi, I'm <span class="hl">Sonni</span>.</h1>
+    <p>This is where I write about whatever's on my mind: code, ideas, things I've made, and anything else that comes up.</p>
+  </section>
+  <section class="wrap">
+    {posts.length > 0 ? (
+      <div class="grid">{posts.map((post, i) => <PostCard post={post} index={i} />)}</div>
+    ) : (
+      <div class="empty">
+        <div class="big" aria-hidden="true">✏️</div>
+        <h2>First post coming soon</h2>
+        <p>Nothing here yet. Check back shortly.</p>
+      </div>
+    )}
+  </section>
+</Base>
