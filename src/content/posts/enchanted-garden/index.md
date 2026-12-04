@@ -4,6 +4,8 @@ description: "An evening among the lights at Roma Street Parkland."
 date: 2026-12-04
 tags: ["walks", "brisbane", "night out"]
 emoji: "✨"
+cover: "./moon.jpg"
+coverAlt: "A large glowing moon in a garden covered in golden fairy lights, with a pond in front and blue-lit trees behind"
 draft: false
 ---
 
