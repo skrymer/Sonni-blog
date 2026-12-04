@@ -71,6 +71,22 @@ Next to it, the Spectacle Rockery's strange cacti and succulents were spotlit in
 
 ![Cacti and succulents in the Spectacle Rockery lit white, with palm trees glowing blue behind](./rockery.jpg)
 
+Further along, the path turned into a tunnel of trees, all lit deep blue and purple, with strings of lights wrapped around the trunks.
+
+![A path through a tunnel of trees lit deep blue and purple, with lights wrapped around the trunks and people walking ahead](./blue-tunnel.jpg)
+
+At the end was my favourite part: the smoke bubbles. A machine sent clouds of bubbles drifting through the mist, each one filled with smoke, and when you caught one it burst into a little puff.
+
+![Smoke-filled bubbles floating through blue mist under the trees, with the city lights behind](./smoke-bubbles.jpg)
+
+![Bubbles streaming out of a glowing bubble machine into the crowd](./bubble-machine.jpg)
+
+Everyone was reaching up to catch them, kids and grown-ups alike. My daughter was right in the middle of it.
+
+![My daughter reaching up with both arms to catch the floating bubbles](./catching-bubbles.jpg)
+
+![My wife and daughter catching bubbles together under the blue-lit trees](./bubbles-together.jpg)
+
 <More of the trail to come.>
 
 ## Worth it?
