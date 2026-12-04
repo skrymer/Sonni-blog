@@ -13,10 +13,6 @@ draft: true
 
 <How I got to Roma Street Parkland, first look at the entrance.>
 
-## Among the lights
-
-<The highlights of the trail, a photo after each.>
-
 ## Food and drinks
 
 Before the lights, the food trucks outside were already taking orders. Celebration Lawn was full of picnic blankets, prams and kids running about, with a queue at every truck.
@@ -40,6 +36,38 @@ We sat down on the grass to eat, and the ice cream started melting into the panc
 As it got darker, the big fig tree behind the food trucks lit up in purple and red, its hanging roots glowing like curtains.
 
 ![A large fig tree lit purple and red from below, behind a white picket fence and a food truck](./lit-tree.jpg)
+
+## Among the lights
+
+By the time we'd finished eating, it was getting dark. Down by the lake, the fountain was shooting up in orange and pink, with coloured lights reflected in the water all around it.
+
+![The lake fountain lit orange and pink at dusk, with coloured lights reflected in the water](./fountain.jpg)
+
+Right at the edge of the lake, the water lilies were lit purple, with a cluster of bright pink flowers in the middle.
+
+![Water lilies glowing purple, with a cluster of pink flowers and coloured reflections on the water](./water-lilies.jpg)
+
+Then it was time to head in, under the fig trees and past a big glowing entry sign.
+
+![A tall yellow entry sign under fig trees lit pink and purple, with people walking up the path](./entry.jpg)
+
+Looking back from the path, the lawn was still busy, with people queuing for the trucks under the city lights.
+
+![Celebration Lawn at night from above, with crowds, food trucks and the purple-lit fig tree](./lawn-night.jpg)
+
+Inside, the trees were lit from below in deep blue and green, so their pale trunks almost glowed.
+
+![Trees lit blue and green from below, with fairy lights in the garden bed in front](./blue-trees.jpg)
+
+The highlight was a huge glowing moon sitting in a garden covered in thousands of tiny golden lights, with a pond and blue lights along the water's edge.
+
+![A large glowing moon in a garden covered in golden fairy lights, with a pond in front and blue-lit trees behind](./moon.jpg)
+
+Next to it, the Spectacle Rockery's strange cacti and succulents were spotlit in white, with blue-lit palms behind.
+
+![Cacti and succulents in the Spectacle Rockery lit white, with palm trees glowing blue behind](./rockery.jpg)
+
+<More of the trail to come.>
 
 ## Worth it?
 
