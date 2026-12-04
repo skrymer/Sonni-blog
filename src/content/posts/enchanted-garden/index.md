@@ -95,7 +95,7 @@ Next came a grove of palms with long, drooping leaves, hung with strings of whit
 
 ![Strings of white lights hanging like raindrops between palm trunks, with green-lit leaves and mist behind](./light-strings.jpg)
 
-Near the end, the path climbed up above the lake, and we could look back over the whole thing: the fountain glowing orange, the lit trees around the water, and the city lights behind.
+Halfway through, the path climbed up above the lake, and we could look back over the whole thing: the fountain glowing orange, the lit trees around the water, and the city lights behind.
 
 ![The lake from above at night, with the fountain glowing orange, lit trees around the edge and apartment towers behind](./lake-view.jpg)
 
