@@ -1,17 +1,13 @@
 ---
 title: "The Enchanted Garden"
-description: "<One sentence: an evening among the lights at Roma Street Parkland.>"
+description: "An evening among the lights at Roma Street Parkland."
 date: 2026-12-04
 tags: ["walks", "brisbane", "night out"]
 emoji: "✨"
-draft: true
+draft: false
 ---
 
-<Opening: why I went, who with, which session.>
-
-## Getting there
-
-<How I got to Roma Street Parkland, first look at the entrance.>
+We spent an evening at the Enchanted Garden at Roma Street Parkland, my wife, my daughter and me. Food first, then the lights.
 
 ## Food and drinks
 
@@ -124,7 +120,3 @@ On the way out, the boardwalk was lined with tall red neon poles, like glowing r
 The last view was back over the lake, with the reeds glowing every colour, the boardwalk winding around the water and the city towers lit up behind.
 
 ![The lake at night, with reeds lit green, blue and pink, a boardwalk curving around the water and city towers behind](./way-out.jpg)
-
-## Worth it?
-
-<A few honest lines to finish.>
