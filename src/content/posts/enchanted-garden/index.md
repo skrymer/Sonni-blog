@@ -87,6 +87,10 @@ Everyone was reaching up to catch them, kids and grown-ups alike. My daughter wa
 
 ![My wife and daughter catching bubbles together under the blue-lit trees](./bubbles-together.jpg)
 
+Past the bubbles, the trees had strings of round lights wrapped down their trunks, and the colours rippled through them, fading from warm orange to purple.
+
+<video src="/Sonni-blog/posts/enchanted-garden/tree-lights.mp4" poster="/Sonni-blog/posts/enchanted-garden/tree-lights-poster.jpg" autoplay muted loop playsinline style="width:100%;border-radius:12px" aria-label="Lights wrapped around a tree trunk changing from orange to purple"></video>
+
 <More of the trail to come.>
 
 ## Worth it?
