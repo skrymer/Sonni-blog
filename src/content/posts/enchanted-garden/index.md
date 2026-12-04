@@ -27,11 +27,15 @@ Before the lights, the food trucks outside were already taking orders. Celebrati
 
 ![My daughter smiling on the lawn, with the crowd and the glowing bar sign behind her](./lawn-selfie.jpg)
 
-I went for poffertjes, a paper plate of little Dutch pancakes dusted with icing sugar and drizzled with chocolate, with a big scoop of ice cream on top. My daughter got a fresh juice from the Nude Juice truck, crowned with a wedge of watermelon and a slice of orange.
+I went for poffertjes, a paper plate of little Dutch pancakes dusted with icing sugar and topped with sliced banana, chocolate and a big scoop of ice cream. My daughter got a fresh juice from the Nude Juice truck, crowned with a wedge of watermelon and a slice of orange.
 
 ![My daughter giving a peace sign in front of the green Nude Juice truck](./nude-juice.jpg)
 
 ![Me holding my plate of poffertjes and ice cream, with my daughter and her juice beside me](./food.jpg)
+
+We sat down on the grass to eat, and the ice cream started melting into the pancakes almost straight away.
+
+![Close-up of the poffertjes on the grass, with banana, chocolate and melting ice cream](./poffertjes.jpg)
 
 ## Worth it?
 
