@@ -63,6 +63,10 @@ The highlight was a huge glowing moon sitting in a garden covered in thousands o
 
 ![A large glowing moon in a garden covered in golden fairy lights, with a pond in front and blue-lit trees behind](./moon.jpg)
 
+Up close, the moon was even better. You could see every crater, and it sat in a bed of red and white flowers scattered with tiny lights, like stars around it.
+
+![Close-up of the glowing moon, showing its craters, in a bed of red and white flowers with fairy lights](./moon-close.jpg)
+
 Next to it, the Spectacle Rockery's strange cacti and succulents were spotlit in white, with blue-lit palms behind.
 
 ![Cacti and succulents in the Spectacle Rockery lit white, with palm trees glowing blue behind](./rockery.jpg)
