@@ -24,5 +24,3 @@ draft: true
 ## Worth it?
 
 <A few honest lines to finish.>
-
-> **Good to know:** The Enchanted Garden runs nightly at Roma Street Parkland until 19 December 2026, in 45-minute sessions between 6:30pm and 9:15pm. Tickets are $9.50 for ages 13 and up, $7.50 for ages 3 to 12, with family bundles available.
