@@ -99,7 +99,31 @@ Halfway through, the path climbed up above the lake, and we could look back over
 
 ![The lake from above at night, with the fountain glowing orange, lit trees around the edge and apartment towers behind](./lake-view.jpg)
 
-<More of the trail to come.>
+From there, the boardwalk looked down into the garden below, where blue light and tiny green specks like fireflies drifted over the leaves.
+
+![Looking down through green-lit leaves into a garden glowing blue, scattered with tiny points of light](./canopy-lights.jpg)
+
+We followed the raised boardwalk on through the trees, all lit red, pink and purple.
+
+![My daughter walking along a raised boardwalk under trees lit red and purple, with a spotlight glowing beside the railing](./boardwalk.jpg)
+
+Then the path dropped down into the fern gully, which was the most colourful bit of the whole night. The tree ferns were lit pink, yellow, green and orange, with a line of neon running along the edge of the path and mist rolling across it.
+
+![Walking through the fern gully, with tree ferns lit pink, yellow and green, neon along the path edge and blue mist](./fern-path.jpg)
+
+Disco balls hung from the trees, scattering little flecks of light over the ferns.
+
+![A disco ball hanging under a hot-pink tree fern, with a blue beam of light cutting across the garden](./fern-disco.jpg)
+
+![A disco ball in a red-lit tree, with green and red mist and blue lights glowing in the water below](./misty-disco.jpg)
+
+On the way out, the boardwalk was lined with tall red neon poles, like glowing reeds, with a net of blue lights draped over the trees ahead.
+
+![A boardwalk lined with tall red neon poles, with people walking towards a net of blue lights draped over the trees](./red-poles.jpg)
+
+The last view was back over the lake, with the reeds glowing every colour, the boardwalk winding around the water and the city towers lit up behind.
+
+![The lake at night, with reeds lit green, blue and pink, a boardwalk curving around the water and city towers behind](./way-out.jpg)
 
 ## Worth it?
 
