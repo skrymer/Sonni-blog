@@ -91,6 +91,14 @@ Past the bubbles, the trees had strings of round lights wrapped down their trunk
 
 <video src="/Sonni-blog/posts/enchanted-garden/tree-lights.mp4" poster="/Sonni-blog/posts/enchanted-garden/tree-lights-poster.jpg" autoplay muted loop playsinline style="width:100%;border-radius:12px" aria-label="Lights wrapped around a tree trunk changing from orange to purple"></video>
 
+Next came a grove of palms with long, drooping leaves, hung with strings of white lights like raindrops, and mist drifting between the trunks.
+
+![Strings of white lights hanging like raindrops between palm trunks, with green-lit leaves and mist behind](./light-strings.jpg)
+
+Near the end, the path climbed up above the lake, and we could look back over the whole thing: the fountain glowing orange, the lit trees around the water, and the city lights behind.
+
+![The lake from above at night, with the fountain glowing orange, lit trees around the edge and apartment towers behind](./lake-view.jpg)
+
 <More of the trail to come.>
 
 ## Worth it?
