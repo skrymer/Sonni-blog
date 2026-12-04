@@ -19,7 +19,13 @@ draft: true
 
 ## Food and drinks
 
-<Anything eaten on Celebration Lawn before or after.>
+Before the lights, the food trucks outside were already taking orders. Celebration Lawn was full of picnic blankets, prams and kids running about, with a queue at every truck.
+
+![Celebration Lawn at dusk, with picnic blankets on the grass and food trucks lined up along the wall](./lawn-stage.jpg)
+
+![Families on the lawn in front of the trucks, with lit-up birds glowing on the stone wall](./lawn-trucks.jpg)
+
+<What we ate, more to come.>
 
 ## Worth it?
 
