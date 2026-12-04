@@ -37,6 +37,10 @@ We sat down on the grass to eat, and the ice cream started melting into the panc
 
 ![Close-up of the poffertjes on the grass, with banana, chocolate and melting ice cream](./poffertjes.jpg)
 
+As it got darker, the big fig tree behind the food trucks lit up in purple and red, its hanging roots glowing like curtains.
+
+![A large fig tree lit purple and red from below, behind a white picket fence and a food truck](./lit-tree.jpg)
+
 ## Worth it?
 
 <A few honest lines to finish.>
