@@ -11,9 +11,13 @@ Day one of our road trip to Sydney, from Brisbane down to Grafton. <One line: ho
 
 ## Leaving Brisbane
 
-<A few words: packing the car, the mood, how the start went.>
+The car was packed and ready to go, with a big blue duffel in the middle of the boot and a red Christmas bag squeezed in next to it.
 
-<Photo: the packed car, or everyone ready to go>
+![The open boot of a white car, packed with a blue duffel, a black bag, folded blankets and a red Christmas bag](./packed-boot.jpg)
+
+![The front of the white car in the driveway, half in the morning shade](./packed-car.jpg)
+
+<A few words, if you like: the mood, and how the start went.>
 
 ## Breakfast in Brunswick Heads
 
