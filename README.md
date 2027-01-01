@@ -11,6 +11,10 @@ Built with [Astro](https://astro.build) and deployed to GitHub Pages by `.github
 3. Set `draft: false` (or remove it) to publish.
 4. Strip location metadata from photos before committing. The repo is public.
 
+## Feed
+
+`src/pages/rss.xml.ts` builds the feed at `rss.xml`. New posts are added when they're published, and drafts stay out.
+
 ## Local development
 
 ```sh
