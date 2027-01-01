@@ -113,3 +113,10 @@ a { color: inherit; }
 .site-footer { border-top: var(--border); background: var(--ink); color: var(--paper); padding-block: 1.5rem; font-family: var(--mono); font-size: .8rem; }
 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+/* Subscribe box, above the footer on every page */
+.subscribe { background: var(--green); border: var(--border); border-radius: var(--radius); box-shadow: var(--shadow); padding: 1.5rem; margin-bottom: 4rem; transform: rotate(-.5deg); }
+.subscribe h2 { font-size: 1.8rem; line-height: 1.05; letter-spacing: -.03em; margin: 0 0 .5rem; }
+.subscribe p { margin: 0 0 1.1rem; }
+.subscribe a { display: inline-block; font-family: var(--mono); font-weight: 700; font-size: .9rem; text-decoration: none; background: var(--yellow); border: var(--border); border-radius: 999px; padding: .4rem 1rem; box-shadow: 4px 4px 0 var(--ink); }
+.subscribe a:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--ink); }

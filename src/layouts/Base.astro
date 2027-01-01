@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import Subscribe from '../components/Subscribe.astro';
 interface Props { title?: string; description?: string; image?: string }
 const site = 'Sonni';
 const { title, description = 'Everyday life by Sonni Nielsen: holidays, food, walks and things I notice along the way.', image } = Astro.props;
@@ -32,6 +33,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
       </div>
     </header>
     <main><slot /></main>
+    <Subscribe />
     <footer class="site-footer"><div class="wrap">Written by Sonni Nielsen, about whatever.</div></footer>
   </body>
 </html>
