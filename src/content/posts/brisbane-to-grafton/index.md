@@ -53,6 +53,8 @@ Just before the Yamba turnoff we drove over the big bridge across the Clarence R
 
 ## Yamba
 
+Yamba was great, with nice beaches and not too crowded.
+
 A white lighthouse stood up on the headland, with the beach curving round below it.
 
 ![Yamba's headland with a white lighthouse among the trees, a sandy beach curving in from the right and waves in front](./yamba-lighthouse.jpg)
@@ -68,8 +70,6 @@ There was some wildlife too. A water dragon with a red belly and a striped tail 
 And one bright purple flower in the middle of all the green.
 
 ![A single purple flower among green leaves](./purple-flower.jpg)
-
-<A few words, if you like: what you did in Yamba.>
 
 ## Grafton
 
