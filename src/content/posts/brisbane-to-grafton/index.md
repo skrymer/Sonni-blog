@@ -4,7 +4,9 @@ description: "Day one of our Sydney road trip, from Brisbane down to Grafton."
 date: 2027-01-02
 tags: ["sydney trip 2027", "road trip", "holiday"]
 emoji: "🚗"
-draft: true
+cover: "./yamba-lighthouse.jpg"
+coverAlt: "A white lighthouse on Yamba's green headland, with a sandy beach curving round below it and waves in front"
+draft: false
 ---
 
 Day one of our road trip to Sydney, from Brisbane down to Grafton.
