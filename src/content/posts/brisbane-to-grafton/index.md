@@ -19,7 +19,7 @@ The car was packed and ready to go, with a big blue duffel in the middle of the 
 
 <A few words, if you like: the mood, and how the start went.>
 
-## Breakfast in Brunswick Heads
+## Brunswick Heads
 
 We stopped for breakfast at Bruns Bakery. Two pies with golden, cheesy tops, a coffee, and a big sugared doughnut piled with cream and strawberries.
 
@@ -30,6 +30,14 @@ My pie was great, one of the top pies I've had. 4.7 stars.
 ![A pie with melted cheese and crispy dark red bits on top, with a wooden fork in front](./cheesy-pie.jpg)
 
 ![A long sugared doughnut in a cardboard tray, filled with cream and topped with strawberries and red sauce](./strawberry-doughnut.jpg)
+
+Brunswick Heads was busy, with cars parked side by side all the way down the street, big clouds overhead and hills at the far end.
+
+![A wide street in Brunswick Heads lined with parked cars, with trees on the left, shops on the right and hills in the distance](./brunswick-street.jpg)
+
+There were shops with umbrellas and clothes racks out front, and one huge pine by the road that towered over everything.
+
+![A corner shop with umbrellas and clothes racks outside, and a very tall pine next to the road](./brunswick-corner.jpg)
 
 ## On the road
 
