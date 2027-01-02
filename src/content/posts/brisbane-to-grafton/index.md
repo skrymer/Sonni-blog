@@ -57,11 +57,7 @@ A white lighthouse stood up on the headland, with the beach curving round below 
 
 ![Yamba's headland with a white lighthouse among the trees, a sandy beach curving in from the right and waves in front](./yamba-lighthouse.jpg)
 
-![The same bay with a wave breaking in front, the headland and lighthouse behind, and rocks in the corner](./yamba-beach.jpg)
-
 The waves kept rolling in across the bay.
-
-![White surf rolling across green water, with the headland and lighthouse behind under a blue sky](./yamba-surf.jpg)
 
 ![Surf in the bay seen over the top of a big grey rock, with the headland behind](./yamba-surf-rocks.jpg)
 
@@ -74,8 +70,6 @@ Big rocks were piled up along the water, some of them streaked with rusty brown,
 One rock was full of little round holes, like a big grey sponge.
 
 ![A big grey rock full of round holes, with surf and the headland behind it](./yamba-rock.jpg)
-
-![The same rock a little closer, with the round holes along the top and waves behind](./yamba-rock-close.jpg)
 
 There was some wildlife too. A water dragon with a red belly and a striped tail sat next to a blue bench as if it was posing :)
 
