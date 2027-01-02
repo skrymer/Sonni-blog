@@ -7,7 +7,7 @@ emoji: "🚗"
 draft: true
 ---
 
-Day one of our road trip to Sydney, from Brisbane down to Grafton. <One line: how the day went overall.>
+Day one of our road trip to Sydney, from Brisbane down to Grafton.
 
 ## Leaving Brisbane
 
@@ -16,8 +16,6 @@ The car was packed and ready to go, with a big blue duffel in the middle of the 
 ![The open boot of a white car, packed with a blue duffel, a black bag, folded blankets and a red Christmas bag](./packed-boot.jpg)
 
 ![The front of the white car in the driveway, half in the morning shade](./packed-car.jpg)
-
-<A few words, if you like: the mood, and how the start went.>
 
 ## Brunswick Heads
 
@@ -49,8 +47,6 @@ Just before the Yamba turnoff we drove over the big bridge across the Clarence R
 
 ![The motorway climbing onto a tall bridge, with cars ahead, a steel lift tower on the right and big white clouds](./big-bridge.jpg)
 
-<A few words: what you saw, what was playing, anything funny that happened.>
-
 ## Yamba
 
 Yamba was great, with nice beaches and not too crowded.
@@ -73,6 +69,4 @@ And one bright purple flower in the middle of all the green.
 
 ## Grafton
 
-<A few words: what you saw, and how the day ended.>
-
-<Photo: the river, a park or a street>
+Not much to mention about Grafton. Just a stop on the way to Sydney.
