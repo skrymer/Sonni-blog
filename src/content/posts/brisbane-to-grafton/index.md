@@ -41,6 +41,10 @@ There were shops with umbrellas and clothes racks out front, and one huge pine b
 
 ## On the road
 
+Back on the motorway, the sign said 129 km to Grafton and 724 km to Sydney.
+
+![A green M1 Pacific Motorway sign: Woodburn 35, Grafton 129, Sydney 724](./motorway-sign.jpg)
+
 <A few words: what you saw, what was playing, anything funny that happened.>
 
 <Photo: a view or a stop along the way>
