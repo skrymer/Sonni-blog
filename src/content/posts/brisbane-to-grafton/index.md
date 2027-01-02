@@ -53,9 +53,23 @@ Just before the Yamba turnoff we drove over the big bridge across the Clarence R
 
 ## Yamba
 
-<A few words: what you did there. Drop this section if you don't stop.>
+A white lighthouse stood up on the headland, with the beach curving round below it.
 
-<Photo: the beach or the town>
+![Yamba's headland with a white lighthouse among the trees, a sandy beach curving in from the right and waves in front](./yamba-lighthouse.jpg)
+
+The rock by the water was full of little round holes, like a big grey sponge.
+
+![A big grey rock full of round holes, with surf and the headland behind it](./yamba-rock.jpg)
+
+There was some wildlife too. A water dragon with a red belly and a striped tail sat next to a blue bench as if it was posing :)
+
+![A water dragon with a red belly and a black and white striped tail, next to the leg of a blue bench](./water-dragon.jpg)
+
+And one bright purple flower in the middle of all the green.
+
+![A single purple flower among green leaves](./purple-flower.jpg)
+
+<A few words, if you like: what you did in Yamba.>
 
 ## Grafton
 
