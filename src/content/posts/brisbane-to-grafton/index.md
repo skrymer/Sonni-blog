@@ -21,9 +21,15 @@ The car was packed and ready to go, with a big blue duffel in the middle of the 
 
 ## Breakfast in Brunswick Heads
 
-<A few words: what each of you had, and what the place was like.>
+We stopped for breakfast at Bruns Bakery. Two pies with golden, cheesy tops, a coffee, and a big sugared doughnut piled with cream and strawberries.
 
-<Photo: the food, or the bakery>
+![A flaky pie with a golden cheese top on brown paper, next to a green takeaway coffee cup](./pie-and-coffee.jpg)
+
+My pie was great, one of the top pies I've had. 4.7 stars.
+
+![A pie with melted cheese and crispy dark red bits on top, with a wooden fork in front](./cheesy-pie.jpg)
+
+![A long sugared doughnut in a cardboard tray, filled with cream and topped with strawberries and red sauce](./strawberry-doughnut.jpg)
 
 ## On the road
 
