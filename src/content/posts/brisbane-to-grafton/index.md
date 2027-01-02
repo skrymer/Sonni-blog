@@ -45,9 +45,11 @@ Further down the motorway, the sign said 58 km to Grafton and 652 km to Sydney.
 
 ![A green M1 Pacific Motorway sign under a blue sky: Grafton 58, Coffs Hbr 128, Sydney 652](./motorway-sign.jpg)
 
-<A few words: what you saw, what was playing, anything funny that happened.>
+Just before the Yamba turnoff we drove over the big bridge across the Clarence River at Harwood, with the lift tower of the old bridge standing next to it.
 
-<Photo: a view or a stop along the way>
+![The motorway climbing onto a tall bridge, with cars ahead, a steel lift tower on the right and big white clouds](./big-bridge.jpg)
+
+<A few words: what you saw, what was playing, anything funny that happened.>
 
 ## Yamba
 
